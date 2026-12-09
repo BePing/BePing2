@@ -1,5 +1,12 @@
 
 
+### [2.10.1](https://github.com/BePing/BePing2/compare/v2.10.0...v2.10.1) (2026-12-09)
+
+
+### Chores
+
+* legal texts moved to legal.beping.be ([#788](https://github.com/BePing/BePing2/issues/788)) ([d665766](https://github.com/BePing/BePing2/commit/d6657664ddca92be5d3595c3e3a61a972c2528fe))
+
 ## [2.10.0](https://github.com/Fllorent0D/BePing2/compare/v2.9.138...v2.10.0) (2024-10-12)
 
 
